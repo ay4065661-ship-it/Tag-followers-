@@ -1,0 +1,6 @@
+{
+  "name": "Followers Booster",
+  "description": "Order legitimate Instagram follower growth packages with UPI payment verification and real-time order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

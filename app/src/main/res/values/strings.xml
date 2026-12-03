@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Followers Booster</string>
+    <string name="nav_boost">Boost</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_support">Support</string>
+    <string name="hero_badge">LEGITIMATE PROMOTIONAL GROWTH</string>
+    <string name="hero_title">Grow Your Instagram Audience Safely</string>
+    <string name="hero_subtitle">No login or password required. Pick a package, enter your public @username, and pay via UPI.</string>
+    <string name="trust_no_password">We never ask for your Instagram password. Only your public @username is needed.</string>
+    <string name="delivery_disclaimer">Follower delivery speed and completion depend on the selected service package and require your Instagram profile to be set to Public.</string>
+    <string name="label_instagram_username">Instagram Username</string>
+    <string name="placeholder_instagram_username">e.g. creator_studio</string>
+    <string name="label_select_package">Select Followers Package</string>
+    <string name="label_total_payment">Total Payment</string>
+    <string name="btn_place_order">Place Order</string>
+    <string name="btn_pay_now">Pay Now via UPI</string>
+    <string name="btn_copy_number">Copy Number</string>
+    <string name="label_payment_number">Payment Mobile Number (UPI)</string>
+    <string name="label_upi_tx_id">UPI Transaction ID / UTR</string>
+    <string name="btn_submit_utr">Submit Transaction ID</string>
+    <string name="unverified_payment_notice">Manual Verification Required: Your order is never marked as paid until our admin manually verifies your UPI Transaction ID.</string>
+    <string name="btn_contact_support">Contact Support</string>
+    <string name="title_privacy_policy">Privacy Policy</string>
+    <string name="title_terms_conditions">Terms &amp; Conditions</string>
+    <string name="title_admin_panel">Admin Panel</string>
+</resources>
